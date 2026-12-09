@@ -1,6 +1,6 @@
-# 單元五｜SolarWinds：主機清乾淨，身分就安全了嗎？
+# 延伸案例｜SolarWinds：主機清乾淨，身分就安全了嗎？
 
-[← 單元四：Volt Typhoon](04-volt-typhoon.md) · [目錄](README.md)
+[相關案例：Volt Typhoon](04-volt-typhoon.md) · [目錄](README.md)
 
 > **延伸閱讀・公開案例。** 案件背景來自 CISA，文末練習是自編情境。
 
