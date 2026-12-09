@@ -1,6 +1,6 @@
-# 單元四｜Volt Typhoon：合法工具也能留下異常
+# 延伸案例｜Volt Typhoon：合法工具也能留下異常
 
-[← 單元三：鑑識工具與日誌演練](03-forensic-tools-lab.md) · [目錄](README.md) · [單元五：SolarWinds →](05-solarwinds-identity.md)
+[← 單元三：鑑識工具與日誌演練](03-forensic-tools-lab.md) · [目錄](README.md) · [相關案例：SolarWinds](05-solarwinds-identity.md)
 
 > **延伸閱讀・公開案例。** 不是原課程內容。下面把公開通報的發現和自編練習分開。
 
